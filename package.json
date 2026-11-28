@@ -1,0 +1,14 @@
+{
+  "name": "domino-to-the-moon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "달까지 도미노 (Domino to the Moon) — 순수 JS/Canvas 브라우저 방치형 증분 게임",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs 8080",
+    "test": "node --test tests/*.test.mjs",
+    "test:sim": "node --test tests/sim.test.mjs tests/meta.test.mjs",
+    "balance": "node tools/balance-report.mjs"
+  },
+  "license": "UNLICENSED"
+}
